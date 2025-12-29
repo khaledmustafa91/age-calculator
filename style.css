@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f7fb;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter",
+      "Segoe UI", Roboto, sans-serif;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 700px;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .card {
+    padding: 22px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  }
+
+  h1 {
+    font-size: 16px;
+    margin: 0 0 6px;
+    color: #111827;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 14px;
+  }
+
+  input {
+    width: 90%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .results {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .box {
+    padding: 12px;
+    border-radius: 14px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+  }
+
+  .label {
+    font-size: 11px;
+    color: #6b7280;
+  }
+
+  @media (max-width: 640px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .field {
+    position: relative;
+    margin-bottom: 14px;
+  }
+
+  .field input {
+    width: 90%;
+    padding: 14px 12px 6px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+    outline: none;
+    background: white;
+  }
+
+  .field label {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 13px;
+    color: #9ca3af;
+    pointer-events: none;
+    transition: all 0.2s ease;
+    background: white;
+    padding: 0 4px;
+  }
+
+  .field input:focus+label,
+  .field input:not(:placeholder-shown)+label {
+    top: 6px;
+    font-size: 11px;
+    color: #6366f1;
+  }
